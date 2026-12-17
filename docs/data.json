@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T22:51:44.032620+00:00",
+  "updated_at": "2026-12-17T02:58:07.997205+00:00",
   "fountains": [
     {
       "name": "Select fountain or splash pad",
@@ -26,8 +26,8 @@
       "name": "Rosemary Gardens water play, Islington",
       "lat": 51.54097,
       "lon": -0.09463,
-      "status": "off",
-      "reported_at": "2026-12-12T15:53:00+00:00"
+      "status": "on",
+      "reported_at": "2026-06-25T14:02:00+00:00"
     },
     {
       "name": "Highbury Fields water play, Islington",
@@ -55,7 +55,7 @@
       "lat": 51.5965,
       "lon": -0.07315,
       "status": "off",
-      "reported_at": "2026-12-13T18:56:00+00:00"
+      "reported_at": "2026-06-24T17:08:00+00:00"
     },
     {
       "name": "Whittington Park water play, Archway",
@@ -391,7 +391,7 @@
       "lat": 51.4024,
       "lon": -0.02969,
       "status": "off",
-      "reported_at": "2026-12-13T18:56:00+00:00"
+      "reported_at": "2026-05-26T23:19:00+00:00"
     },
     {
       "name": "Magic Garden water play, Hampton Court Palace",
@@ -517,7 +517,7 @@
       "lat": 51.51101,
       "lon": -0.11701,
       "status": "off",
-      "reported_at": "2026-12-12T15:53:00+00:00"
+      "reported_at": "2026-07-17T17:47:00+00:00"
     },
     {
       "name": "Russell Square Gardens fountain, Bloomsbury",
