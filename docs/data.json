@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T00:03:28.095667+00:00",
+  "updated_at": "2026-12-19T05:33:48.605947+00:00",
   "fountains": [
     {
       "name": "Select fountain or splash pad",
@@ -208,8 +208,8 @@
       "name": "St John at Hackney Churchyard Gardens fountains, Hackney",
       "lat": 51.54721,
       "lon": -0.05704,
-      "status": "off",
-      "reported_at": "2026-12-18T02:48:00+00:00"
+      "status": "unknown",
+      "reported_at": null
     },
     {
       "name": "Clissold Park splash pad, Stoke Newington",
@@ -334,8 +334,8 @@
       "name": "Rookery paddling pool, Streatham Common",
       "lat": 51.42163,
       "lon": -0.13271,
-      "status": "off",
-      "reported_at": "2026-12-18T02:48:00+00:00"
+      "status": "on",
+      "reported_at": "2026-06-23T18:29:00+00:00"
     },
     {
       "name": "Clapham Common splash pad",
