@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T07:32:08.339737+00:00",
+  "updated_at": "2026-12-20T14:01:01.430825+00:00",
   "fountains": [
     {
       "name": "Select fountain or splash pad",
@@ -194,22 +194,22 @@
       "name": "Goodman's Field fountains, Aldgate",
       "lat": 51.51285,
       "lon": -0.07339,
-      "status": "unknown",
-      "reported_at": null
+      "status": "off",
+      "reported_at": "2026-12-18T06:36:00+00:00"
     },
     {
       "name": "The Children's Play Pavilion & Park splash pad, Mile End Park",
       "lat": 51.52175,
       "lon": -0.03804,
-      "status": "unknown",
-      "reported_at": null
+      "status": "off",
+      "reported_at": "2026-12-18T06:36:00+00:00"
     },
     {
       "name": "St John at Hackney Churchyard Gardens fountains, Hackney",
       "lat": 51.54721,
       "lon": -0.05704,
-      "status": "unknown",
-      "reported_at": null
+      "status": "off",
+      "reported_at": "2026-12-18T02:48:00+00:00"
     },
     {
       "name": "Clissold Park splash pad, Stoke Newington",
@@ -334,8 +334,8 @@
       "name": "Rookery paddling pool, Streatham Common",
       "lat": 51.42163,
       "lon": -0.13271,
-      "status": "on",
-      "reported_at": "2026-06-23T18:29:00+00:00"
+      "status": "off",
+      "reported_at": "2026-12-18T02:48:00+00:00"
     },
     {
       "name": "Clapham Common splash pad",
@@ -439,8 +439,8 @@
       "name": "Duke of York Square fountains, Chelsea",
       "lat": 51.48809,
       "lon": -0.1605,
-      "status": "unknown",
-      "reported_at": null
+      "status": "off",
+      "reported_at": "2026-12-18T06:20:00+00:00"
     },
     {
       "name": "Duke's Meadows paddling pool, Chiswick",
